@@ -1,0 +1,10 @@
+<!DOCTYPE 
+html>\n<html 
+lang="en">\n<head>\n 
+<meta 
+charset="UTF-8">\n 
+<meta 
+name="viewport" 
+content="width=device-width, 
+initial-scale=1.0">\n 
+<title>Fun Facts</title>\n <style>\n body { font-family: Arial, sans-serif; margin: 20px; }\n #fact { font-size: 24px; margin-bottom: 10px; }\n button { padding: 10px 20px; font-size: 16px; }\n #container { max-width: 600px; border: 1px solid #ccc; padding: 20px; border-radius: 10px; }\n </style>\n</head>\n<body>\n <div id="container">\n <div id="fact">Click the button for a fun fact!</div>\n <button onclick="getRandomFact()">Get New Fact</button>\n </div>\n <script>\n const facts = [\n 'Bananas are berries, but strawberries are not.',\n 'Honey never spoils.',\n 'A group of flamingos is called a "flamboyance."',\n 'Octopuses have three hearts.',\n 'You can hear a blue whale's heartbeat from more than 2 miles away.'\n ];\n function getRandomFact() {\n const randomIndex = Math.floor(Math.random() * facts.length);\n document.getElementById('fact').innerText = facts[randomIndex];\n }\n </script>\n</body>\n</html>
